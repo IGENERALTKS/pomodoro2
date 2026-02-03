@@ -1,0 +1,28 @@
+import{Link, Stack} from 'expo-router';
+import{StyleSheet, Text, View} from 'react-native';
+
+export default function NotFoundSceen(){
+    return(
+        <>
+            <Stack.Screen options={{title: 'Ooops!'}}/>
+            <View style={s.container}>
+                <Text>This screen does not exist.</Text>
+                <Link href="/" style={s.link}>
+                <Text>Go to home screen</Text>
+                </Link>
+            </View>
+        </>
+    );
+}
+const s = StyleSheet.create({
+    container:{
+        flex:1,
+        alignItems:'center',
+        justifyContent:'center',
+        paddin
+    },
+    link:{
+        marginTop:15,
+        paddingVertical:15,
+    },
+});
